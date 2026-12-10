@@ -30,3 +30,11 @@ Investigated a Spring Cloud Stream partitioning failure and checked the behaviou
 
 - **ASM MCP Materials Platform** provides search and comparison tools for Materials Project data through an MCP server and a Streamlit client. [Source and setup](https://github.com/sudhanshubliz/asm-mcp-materials-platform)
 - [Portfolio](https://sudhanshu-ratna-thakur.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sudhanshuratna/)
+
+## Developer community
+
+I joined CoderLegion’s Developer Spotlight to discuss Kafka, backend reliability, and building applications with AI. [Read the interview](https://coderlegion.com/34654/built-application-with-prompts-meet-sudhanshu-ratna-thakur-coderlegion-developer-spotlig) · [CoderLegion profile](https://coderlegion.com/user/Sudhanshu.thakur)
+
+<a href="https://coderlegion.com/user/Sudhanshu.thakur">
+  <img src="https://coderlegion.com/codercard/Sudhanshu.thakur.svg" alt="Sudhanshu Ratna Thakur’s CoderLegion profile card" width="420">
+</a>

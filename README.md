@@ -1,6 +1,6 @@
 # Sudhanshu Ratna Thakur
 
-I build Java and Spring services for event-driven systems. My work focuses on Kafka messaging, configuration compatibility, and distributed tracing.
+**Java & Spring · Event-driven systems · Applied AI**
 
 ## Selected open source contributions
 
@@ -30,9 +30,41 @@ Included in [stable v5.1.0](https://github.com/spring-cloud/spring-cloud-stream/
 
 I traced a Spring Cloud Stream partitioning failure to a cache key collision in `StreamBridge` and identified the fix already on `main`. The maintainer ran the regression against both versions and acknowledged my follow-up when closing the issue. [My analysis](https://github.com/spring-cloud/spring-cloud-stream/issues/3242#issuecomment-5694688559) · [Maintainer verification](https://github.com/spring-cloud/spring-cloud-stream/issues/3242#issuecomment-7104365797)
 
-## Projects and links
+## Applied AI
 
-**ASM MCP Materials Platform** exposes Materials Project data through an MCP server over HTTP. A Streamlit client uses the server to search, compare, and export results. [Source and setup](https://github.com/sudhanshubliz/asm-mcp-materials-platform)
+### ASM MCP Materials Platform
+
+Compare `Fe2O3` and `LiFePO4` using Materials Project data and export the results as CSV or JSON.
+
+[Source](https://github.com/sudhanshubliz/asm-mcp-materials-platform) · [Try it](https://asm-mcp-materials-platform.streamlit.app/Compare) · [Tests](https://github.com/sudhanshubliz/asm-mcp-materials-platform/tree/main/tests)
+
+<details>
+<summary>Architecture and comparison results</summary>
+
+```mermaid
+flowchart LR
+    ui["Streamlit"] -->|"MCP over HTTP"| server["FastAPI / FastMCP"]
+    server --> materialsApi["Materials Project API"]
+```
+
+![Fe2O3 and LiFePO4 comparison results with CSV and JSON export buttons](assets/asm-materials-comparison.jpg)
+
+</details>
+
+### Paperwake · Document AI Lab
+
+Paperwake helps bid teams trace tender requirements to supporting evidence. The public Lab uses a synthetic supplier policy to demonstrate page citations and human review.
+
+[Paperwake site](https://paperwake.vercel.app/) · [Source](https://github.com/sudhanshubliz/paperwake-document-ai-lab) · [Try it locally](https://github.com/sudhanshubliz/paperwake-document-ai-lab#run-locally) · [Contribute via Issues](https://github.com/sudhanshubliz/paperwake-document-ai-lab/issues)
+
+<details>
+<summary>Cited answer and reviewer note</summary>
+
+The synthetic policy sets Net 45 as the default for supplier invoices. The Lab cites page 2, where the reviewer can verify the terms. [Sample policy](https://github.com/sudhanshubliz/paperwake-document-ai-lab/blob/main/sample_data/sample_policy.txt)
+
+<img src="assets/paperwake-cited-answer.jpg" alt="Paperwake Lab cites page 2 for Net 45 payment terms and shows the reviewer’s verification note" width="520">
+
+</details>
 
 [Portfolio](https://sudhanshu-ratna-thakur.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sudhanshuratna/)
 

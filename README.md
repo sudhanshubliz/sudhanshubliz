@@ -2,6 +2,15 @@
 
 **Java & Spring · Event-driven systems · Applied AI**
 
+[Contact me on LinkedIn](https://www.linkedin.com/in/sudhanshuratna/) · [Portfolio](https://sudhanshu-ratna-thakur.vercel.app/)
+
+## Languages and tools
+
+- **Languages** — Java, Python, TypeScript, SQL
+- **Backend and messaging** — Spring Boot, Apache Kafka, Kafka Streams, RabbitMQ
+- **Applied AI** — Model Context Protocol (MCP), FastAPI, Streamlit
+- **Observability, testing and CI** — OpenTelemetry, JUnit 5, pytest, Gradle, Maven, GitHub Actions
+
 ## Selected open source contributions
 
 ### OpenTelemetry Java Instrumentation · Spring Rabbit error handling
@@ -65,8 +74,6 @@ The synthetic policy sets Net 45 as the default for supplier invoices. The Lab c
 <img src="assets/paperwake-cited-answer.jpg" alt="Paperwake Lab cites page 2 for Net 45 payment terms and shows the reviewer’s verification note" width="520">
 
 </details>
-
-[Portfolio](https://sudhanshu-ratna-thakur.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sudhanshuratna/)
 
 ## Developer community
 

@@ -9,44 +9,44 @@ I build event-driven Java services and AI tools for document review and data exp
 ## Selected open source contributions
 
 - **OpenTelemetry Java Instrumentation** — Kept trace context available to Spring Rabbit error handlers. [Merged PR #20178](https://github.com/open-telemetry/opentelemetry-java-instrumentation/pull/20178) · [Maintainer approval](https://github.com/open-telemetry/opentelemetry-java-instrumentation/pull/20178#pullrequestreview-5234040415) · [v2.32.0 release notes](https://github.com/open-telemetry/opentelemetry-java-instrumentation/releases/tag/v2.32.0)
-- **Spring for Apache Kafka** — Added configurable record conversion for Kafka share consumers. [PR #4652](https://github.com/spring-projects/spring-kafka/pull/4652) · [Maintainer-applied commit](https://github.com/spring-projects/spring-kafka/commit/51aa7edd8b1f409b8720a19f3aff3ed60618e02a) · [v4.2.0 release](https://github.com/spring-projects/spring-kafka/releases/tag/v4.2.0)
-- **Spring Cloud Stream** — Made the Kafka Streams binder accept shared broker lists from YAML. [PR #3310](https://github.com/spring-cloud/spring-cloud-stream/pull/3310) · [Maintainer-applied commit](https://github.com/spring-cloud/spring-cloud-stream/commit/0a23c7b59a5810fb6d14a87271a2423ffef67494) · [v5.1.0 release](https://github.com/spring-cloud/spring-cloud-stream/releases/tag/v5.1.0)
+- **Spring for Apache Kafka** — Added configurable record conversion for Kafka share consumers. [PR #4652](https://github.com/spring-projects/spring-kafka/pull/4652) · [Maintainer-applied commit](https://github.com/spring-projects/spring-kafka/commit/51aa7edd8b1f409b8720a19f3aff3ed60618e02a) · [v4.2.0 release](https://github.com/spring-projects/spring-kafka/releases/tag/v4.2.0) · [Release proof](https://github.com/spring-projects/spring-kafka/compare/51aa7edd8b1f409b8720a19f3aff3ed60618e02a...v4.2.0)
+- **Spring Cloud Stream** — Made the Kafka Streams binder accept shared broker lists from YAML. [PR #3310](https://github.com/spring-cloud/spring-cloud-stream/pull/3310) · [Maintainer-applied commit](https://github.com/spring-cloud/spring-cloud-stream/commit/0a23c7b59a5810fb6d14a87271a2423ffef67494) · [v5.1.0 release](https://github.com/spring-cloud/spring-cloud-stream/releases/tag/v5.1.0) · [Release proof](https://github.com/spring-cloud/spring-cloud-stream/compare/0a23c7b59a5810fb6d14a87271a2423ffef67494...v5.1.0)
 
 <details>
 <summary>Implementation and regression tests</summary>
 
 **OpenTelemetry Java Instrumentation.** I moved Java agent instrumentation from `invokeListener()` to `executeListener()` so custom error handlers could use the active message-processing span. The regression test covers both simple and direct listener containers. The PR merged on 24 September 2026. [Issue #11545](https://github.com/open-telemetry/opentelemetry-java-instrumentation/issues/11545) · [Regression test](https://github.com/open-telemetry/opentelemetry-java-instrumentation/blob/a43806bc8d9ebf687a70c0b4eb2d26513b616b3c/instrumentation/spring/spring-rabbit-1.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/spring/rabbit/v1_0/SpringRabbitMqTest.java#L517)
 
-**Spring for Apache Kafka.** I passed the configured `RecordMessageConverter` from `ShareKafkaListenerContainerFactory` to `KafkaListenerEndpoint`. Tests verify that the endpoint receives the configured converter and the factory keeps its default behaviour when no converter is set. Soby Chacko applied my commit upstream on 11 September 2026. [Issue #4394](https://github.com/spring-projects/spring-kafka/issues/4394) · [Maintainer confirmation](https://github.com/spring-projects/spring-kafka/pull/4652#issuecomment-5638794965) · [Regression test](https://github.com/spring-projects/spring-kafka/blob/51aa7edd8b1f409b8720a19f3aff3ed60618e02a/spring-kafka/src/test/java/org/springframework/kafka/listener/ShareKafkaMessageListenerContainerUnitTests.java#L317) · [v4.2.0-M2 release notes](https://github.com/spring-projects/spring-kafka/releases/tag/v4.2.0-M2) · [Commit in the stable tag](https://github.com/spring-projects/spring-kafka/compare/51aa7edd8b1f409b8720a19f3aff3ed60618e02a...v4.2.0)
+**Spring for Apache Kafka.** I passed the configured `RecordMessageConverter` from `ShareKafkaListenerContainerFactory` to `KafkaListenerEndpoint`. Tests verify that the endpoint receives the configured converter and the factory keeps its default behaviour when no converter is set. Soby Chacko applied my commit upstream on 11 September 2026. [Issue #4394](https://github.com/spring-projects/spring-kafka/issues/4394) · [Maintainer confirmation](https://github.com/spring-projects/spring-kafka/pull/4652#issuecomment-5638794965) · [Regression test](https://github.com/spring-projects/spring-kafka/blob/51aa7edd8b1f409b8720a19f3aff3ed60618e02a/spring-kafka/src/test/java/org/springframework/kafka/listener/ShareKafkaMessageListenerContainerUnitTests.java#L317) · [v4.2.0-M2 release notes](https://github.com/spring-projects/spring-kafka/releases/tag/v4.2.0-M2)
 
-**Spring Cloud Stream.** I changed the binder to accept YAML lists while preserving comma-separated values and priority for the explicit Kafka Streams broker setting. An embedded Kafka test verifies startup using the shared list. Oleg Zhurakousky applied my commit upstream on 26 October 2026. [Issue #3307](https://github.com/spring-cloud/spring-cloud-stream/issues/3307) · [Regression test](https://github.com/spring-cloud/spring-cloud-stream/blob/0a23c7b59a5810fb6d14a87271a2423ffef67494/binders/kafka-binder/spring-cloud-stream-binder-kafka-streams/src/test/java/org/springframework/cloud/stream/binder/kafka/streams/bootstrap/KafkaStreamsBinderBootstrapTest.java#L89) · [Commit in the stable tag](https://github.com/spring-cloud/spring-cloud-stream/compare/0a23c7b59a5810fb6d14a87271a2423ffef67494...v5.1.0)
+**Spring Cloud Stream.** I changed the binder to accept YAML lists while preserving comma-separated values and priority for the explicit Kafka Streams broker setting. An embedded Kafka test verifies startup using the shared list. Oleg Zhurakousky applied my commit upstream on 26 October 2026. [Issue #3307](https://github.com/spring-cloud/spring-cloud-stream/issues/3307) · [Regression test](https://github.com/spring-cloud/spring-cloud-stream/blob/0a23c7b59a5810fb6d14a87271a2423ffef67494/binders/kafka-binder/spring-cloud-stream-binder-kafka-streams/src/test/java/org/springframework/cloud/stream/binder/kafka/streams/bootstrap/KafkaStreamsBinderBootstrapTest.java#L89)
 
 </details>
 
 ## Languages and Tools
 
 - **Languages** —
-  <img src="https://raw.githubusercontent.com/devicons/devicon/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08/icons/java/java-original.svg" width="16" height="16" alt="" />&nbsp;Java,
-  <img src="https://raw.githubusercontent.com/devicons/devicon/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08/icons/python/python-original.svg" width="16" height="16" alt="" />&nbsp;Python,
-  <img src="https://raw.githubusercontent.com/devicons/devicon/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08/icons/typescript/typescript-original.svg" width="16" height="16" alt="" />&nbsp;TypeScript,
+  <kbd><img src="https://raw.githubusercontent.com/devicons/devicon/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08/icons/java/java-original.svg" width="16" height="16" alt="" />&nbsp;Java</kbd>,
+  <kbd><img src="https://raw.githubusercontent.com/devicons/devicon/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08/icons/python/python-original.svg" width="16" height="16" alt="" />&nbsp;Python</kbd>,
+  <kbd><img src="https://raw.githubusercontent.com/devicons/devicon/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08/icons/typescript/typescript-original.svg" width="16" height="16" alt="" />&nbsp;TypeScript</kbd>,
   SQL
 - **Backend and messaging** —
-  <img src="https://raw.githubusercontent.com/devicons/devicon/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08/icons/spring/spring-original.svg" width="16" height="16" alt="" />&nbsp;Spring Boot,
-  <img src="https://cdn.simpleicons.org/apachekafka/6E7781" width="16" height="16" alt="" />&nbsp;Apache Kafka,
+  <kbd><img src="https://raw.githubusercontent.com/devicons/devicon/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08/icons/spring/spring-original.svg" width="16" height="16" alt="" />&nbsp;Spring&nbsp;Boot</kbd>,
+  <kbd><img src="https://cdn.simpleicons.org/apachekafka/6E7781" width="16" height="16" alt="" />&nbsp;Apache&nbsp;Kafka</kbd>,
   Kafka Streams,
   RabbitMQ
 - **Applied AI** —
   Model Context Protocol (MCP),
   retrieval-augmented generation (RAG),
   OCR,
-  <img src="https://raw.githubusercontent.com/devicons/devicon/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08/icons/fastapi/fastapi-original.svg" width="16" height="16" alt="" />&nbsp;FastAPI,
+  <kbd><img src="https://raw.githubusercontent.com/devicons/devicon/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08/icons/fastapi/fastapi-original.svg" width="16" height="16" alt="" />&nbsp;FastAPI</kbd>,
   Streamlit
 - **Web and data** —
-  <img src="https://raw.githubusercontent.com/devicons/devicon/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08/icons/react/react-original.svg" width="16" height="16" alt="" />&nbsp;React,
+  <kbd><img src="https://raw.githubusercontent.com/devicons/devicon/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08/icons/react/react-original.svg" width="16" height="16" alt="" />&nbsp;React</kbd>,
   Next.js,
-  <img src="https://raw.githubusercontent.com/devicons/devicon/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08/icons/postgresql/postgresql-original.svg" width="16" height="16" alt="" />&nbsp;PostgreSQL
+  <kbd><img src="https://raw.githubusercontent.com/devicons/devicon/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08/icons/postgresql/postgresql-original.svg" width="16" height="16" alt="" />&nbsp;PostgreSQL</kbd>
 - **Observability, testing and CI** —
-  <img src="https://raw.githubusercontent.com/devicons/devicon/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08/icons/opentelemetry/opentelemetry-original.svg" width="16" height="16" alt="" />&nbsp;OpenTelemetry,
+  <kbd><img src="https://raw.githubusercontent.com/devicons/devicon/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08/icons/opentelemetry/opentelemetry-original.svg" width="16" height="16" alt="" />&nbsp;OpenTelemetry</kbd>,
   JUnit 5,
   pytest,
   Gradle,

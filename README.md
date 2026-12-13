@@ -25,11 +25,33 @@ I build event-driven Java services and AI tools for document review and data exp
 
 ## Languages and Tools
 
-- **Languages** — Java, Python, TypeScript, SQL
-- **Backend and messaging** — Spring Boot, Apache Kafka, Kafka Streams, RabbitMQ
-- **Applied AI** — Model Context Protocol (MCP), retrieval-augmented generation (RAG), OCR, FastAPI, Streamlit
-- **Web and data** — React, Next.js, PostgreSQL
-- **Observability, testing and CI** — OpenTelemetry, JUnit 5, pytest, Gradle, Maven, GitHub Actions
+- **Languages** —
+  <img src="https://raw.githubusercontent.com/devicons/devicon/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08/icons/java/java-original.svg" width="16" height="16" alt="" />&nbsp;Java,
+  <img src="https://raw.githubusercontent.com/devicons/devicon/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08/icons/python/python-original.svg" width="16" height="16" alt="" />&nbsp;Python,
+  <img src="https://raw.githubusercontent.com/devicons/devicon/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08/icons/typescript/typescript-original.svg" width="16" height="16" alt="" />&nbsp;TypeScript,
+  SQL
+- **Backend and messaging** —
+  <img src="https://raw.githubusercontent.com/devicons/devicon/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08/icons/spring/spring-original.svg" width="16" height="16" alt="" />&nbsp;Spring Boot,
+  <img src="https://cdn.simpleicons.org/apachekafka/6E7781" width="16" height="16" alt="" />&nbsp;Apache Kafka,
+  Kafka Streams,
+  RabbitMQ
+- **Applied AI** —
+  Model Context Protocol (MCP),
+  retrieval-augmented generation (RAG),
+  OCR,
+  <img src="https://raw.githubusercontent.com/devicons/devicon/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08/icons/fastapi/fastapi-original.svg" width="16" height="16" alt="" />&nbsp;FastAPI,
+  Streamlit
+- **Web and data** —
+  <img src="https://raw.githubusercontent.com/devicons/devicon/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08/icons/react/react-original.svg" width="16" height="16" alt="" />&nbsp;React,
+  Next.js,
+  <img src="https://raw.githubusercontent.com/devicons/devicon/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08/icons/postgresql/postgresql-original.svg" width="16" height="16" alt="" />&nbsp;PostgreSQL
+- **Observability, testing and CI** —
+  <img src="https://raw.githubusercontent.com/devicons/devicon/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08/icons/opentelemetry/opentelemetry-original.svg" width="16" height="16" alt="" />&nbsp;OpenTelemetry,
+  JUnit 5,
+  pytest,
+  Gradle,
+  Maven,
+  GitHub Actions
 
 ## Issue investigation
 

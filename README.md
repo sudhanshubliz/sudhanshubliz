@@ -2,15 +2,15 @@
 
 **Java & Spring · Event-driven systems · Applied AI**
 
-I build event-driven Java services and AI tools for document review and data exploration.
+I build Java and Spring services that process events reliably, and AI tools that help people verify answers against source documents.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/sudhanshuratna/) · [Portfolio](https://sudhanshu-ratna-thakur.vercel.app/)
 
-## Selected open source contributions
+## Shipped engineering work
 
-- **OpenTelemetry Java Instrumentation** — Kept trace context available to Spring Rabbit error handlers. [Merged PR #20178](https://github.com/open-telemetry/opentelemetry-java-instrumentation/pull/20178) · [Maintainer approval](https://github.com/open-telemetry/opentelemetry-java-instrumentation/pull/20178#pullrequestreview-5234040415) · [v2.32.0 release notes](https://github.com/open-telemetry/opentelemetry-java-instrumentation/releases/tag/v2.32.0)
-- **Spring for Apache Kafka** — Added configurable record conversion for Kafka share consumers. [PR #4652](https://github.com/spring-projects/spring-kafka/pull/4652) · [Maintainer-applied commit](https://github.com/spring-projects/spring-kafka/commit/51aa7edd8b1f409b8720a19f3aff3ed60618e02a) · [v4.2.0&nbsp;release](https://github.com/spring-projects/spring-kafka/releases/tag/v4.2.0)&nbsp;·&nbsp;[Release&nbsp;proof](https://github.com/spring-projects/spring-kafka/compare/51aa7edd8b1f409b8720a19f3aff3ed60618e02a...v4.2.0)
-- **Spring Cloud Stream** — Made the Kafka Streams binder accept shared broker lists from YAML. [PR #3310](https://github.com/spring-cloud/spring-cloud-stream/pull/3310) · [Maintainer-applied commit](https://github.com/spring-cloud/spring-cloud-stream/commit/0a23c7b59a5810fb6d14a87271a2423ffef67494) · [v5.1.0&nbsp;release](https://github.com/spring-cloud/spring-cloud-stream/releases/tag/v5.1.0)&nbsp;·&nbsp;[Release&nbsp;proof](https://github.com/spring-cloud/spring-cloud-stream/compare/0a23c7b59a5810fb6d14a87271a2423ffef67494...v5.1.0)
+- **OpenTelemetry Java Instrumentation** — Made Spring Rabbit listener failures visible on the message-processing span, including when an error handler handles the failure. [Merged PR #20178](https://github.com/open-telemetry/opentelemetry-java-instrumentation/pull/20178) · [Maintainer approval](https://github.com/open-telemetry/opentelemetry-java-instrumentation/pull/20178#pullrequestreview-5234040415) · [v2.32.0 release notes](https://github.com/open-telemetry/opentelemetry-java-instrumentation/releases/tag/v2.32.0)
+- **Spring for Apache Kafka** — Enabled Kafka share consumers to use an application-configured record converter. [PR #4652](https://github.com/spring-projects/spring-kafka/pull/4652) · [Upstream commit](https://github.com/spring-projects/spring-kafka/commit/51aa7edd8b1f409b8720a19f3aff3ed60618e02a) · [v4.2.0&nbsp;release](https://github.com/spring-projects/spring-kafka/releases/tag/v4.2.0)&nbsp;·&nbsp;[Commit&nbsp;in&nbsp;v4.2.0](https://github.com/spring-projects/spring-kafka/compare/51aa7edd8b1f409b8720a19f3aff3ed60618e02a...v4.2.0)
+- **Spring Cloud Stream** — Fixed Kafka Streams binder startup when a shared broker list is configured in YAML. [PR #3310](https://github.com/spring-cloud/spring-cloud-stream/pull/3310) · [Upstream commit](https://github.com/spring-cloud/spring-cloud-stream/commit/0a23c7b59a5810fb6d14a87271a2423ffef67494) · [v5.1.0&nbsp;release](https://github.com/spring-cloud/spring-cloud-stream/releases/tag/v5.1.0)&nbsp;·&nbsp;[Commit&nbsp;in&nbsp;v5.1.0](https://github.com/spring-cloud/spring-cloud-stream/compare/0a23c7b59a5810fb6d14a87271a2423ffef67494...v5.1.0)
 
 <details>
 <summary>Implementation and regression tests</summary>
